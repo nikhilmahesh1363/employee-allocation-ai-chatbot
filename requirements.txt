@@ -1,0 +1,8 @@
+streamlit
+pandas
+sqlalchemy
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+groq
